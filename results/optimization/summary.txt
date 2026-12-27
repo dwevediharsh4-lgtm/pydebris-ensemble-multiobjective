@@ -1,0 +1,4 @@
+Common directly digitized samples: 32
+Selected full-data lambda: 0.0
+Best held-out RMSE: MASTER2009
+Historical TLE agreement only; no independent accuracy claim. Bootstrap describes sensitivity, not physical uncertainty.

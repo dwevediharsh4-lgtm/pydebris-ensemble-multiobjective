@@ -1,0 +1,6 @@
+Historical digitized >=10 cm reference only. Fold 0 is full-data descriptive fit; folds 1–4 are held-out. Grid samples anchor-defined region, not exhaustive Pareto front. Equal normalized ideal-distance compromise chosen on training data only.
+         method     rmse_km3      mae_km3  mean_signed_bias_km3  absolute_bias_km3  max_error_km3
+    BCNE (NNLS) 5.207438e-09 3.818917e-09          2.264202e-09       2.264202e-09   1.130373e-08
+MO minimum bias 4.579399e-09 3.290522e-09          9.919305e-10       9.919305e-10   1.355019e-08
+     MO minimax 4.861117e-09 3.619043e-09          2.396538e-09       2.396538e-09   1.068151e-08
+  MO compromise 5.328194e-09 3.916696e-09          2.149428e-09       2.149428e-09   1.252934e-08

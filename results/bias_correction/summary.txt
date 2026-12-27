@@ -1,0 +1,7 @@
+Common direct samples: 32
+Outside envelope: 71.88%
+Pointwise convex RMSE lower bound: 9.006027e-09
+Best held-out method: BCNE (NNLS)
+BCNE held-out RMSE: 5.207438e-09
+Best calibrated individual: Calibrated MASTER2009, RMSE 6.405284e-09
+Historical digitized reference agreement only; not independent physical validation. NNLS is an established technique.

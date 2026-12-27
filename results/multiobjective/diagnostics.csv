@@ -1,0 +1,6 @@
+fold,training_n,evaluation_n,grid_points,infeasible_points,nondominated_points
+0,32,32,121,55,15
+1,24,8,121,20,41
+2,24,8,121,30,37
+3,24,8,121,46,28
+4,24,8,121,50,20
